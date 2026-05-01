@@ -1,0 +1,7 @@
+bitrix/
+upload/
+bitrix/*
+!bitrix/php_interface/
+!bitrix/templates/
+.DS_Store
+.osp/
